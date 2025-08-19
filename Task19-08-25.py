@@ -6,7 +6,7 @@ def valid_triangle(s1, s2, s3):
         elif s1 == s2 or s2 == s3 or s3 == s1:
             print('Isosceles Triangle')
         else:
-            print('Scalen Triangle')
+            print('Scalene Triangle')
         if (s1**2 + s2**2 == s3**2) or (s2**2 + s3**2 == s1**2) or (s1**2 + s3**2 == s2**2):
             print('Right angled Triangle')
         else:
